@@ -35,7 +35,7 @@ Shrink images, GIFs, music and video before you upload them. Everything runs loc
 2. با مرورگر باز کنش (دوبار کلیک)
 3. فایل‌ها رو بکش و رها کن، تنظیمات رو با اسلایدرها عوض کن و دانلود کن
 
-نسخه‌ی آنلاین (GitHub Pages): `https://parswz.github.io/optima-/`
+نسخه‌ی آنلاین (GitHub Pages): `https://parswz.github.io/Optima/`
 
 > برای فونت وزیرمتن اینترنت لازمه؛ بدون اینترنت هم کار می‌کنه ولی با فونت پیش‌فرض سیستم.
 
